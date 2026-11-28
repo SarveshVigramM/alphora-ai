@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: 'alphoraa-ai',
+    base: 'alphoraa-ai/',
     plugins: [
       react(),
       tailwindcss(),
