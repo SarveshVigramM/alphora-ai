@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /Alphoraa-Ai-Innovations/admin
+
+Sitemap: https://www.alphoraa.ai/sitemap.xml
